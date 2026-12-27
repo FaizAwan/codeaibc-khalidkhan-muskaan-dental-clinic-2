@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muskaan Dental Clinic — Sample</title><meta name="description" content="Muskaan Dental Clinic sample website — smile slider, treatment booking.">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:'Trebuchet MS',Verdana,sans-serif;background:#f2fbf8;color:#0f3d33;overflow-x:hidden}
+.sample{background:#0f766e;color:#ccfbf1;text-align:center;padding:8px;font-size:13px;font-weight:800}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:13px 5vw;background:#ffffffee;backdrop-filter:blur(8px);box-shadow:0 4px 18px #0f766e16}
+.logo{font-size:25px;font-weight:800;color:#115e59}.logo b{color:#14b8a6}
+.navbtn{background:#0d9488;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:800;min-height:48px}
+.hero{position:relative;text-align:center;padding:68px 5vw 80px;background:radial-gradient(620px 340px at 50% -6%,#99f6e4,transparent),linear-gradient(#ecfdf5,#f2fbf8);overflow:hidden}
+.bubble{position:absolute;border-radius:50%;background:#5eead455;border:2px solid #5eead488;animation:rise 6s ease-in infinite}
+@keyframes rise{from{transform:translateY(30px);opacity:0}30%{opacity:1}to{transform:translateY(-130px);opacity:0}}
+.hero h1{position:relative;font-size:clamp(42px,9vw,80px);line-height:1.05;color:#0b3b34}.hero h1 em{color:#0d9488;font-style:normal}
+.hero p{position:relative;max-width:540px;margin:16px auto 8px;color:#3f6b62;font-size:17px;line-height:1.7}
+.smileArc{position:relative;width:min(430px,86vw);margin:22px auto 0}
+.smileArc svg{width:100%;height:auto;display:block}
+.chips{position:relative;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.chip{background:#fff;border:2px solid #99f6e4;color:#115e59;font-weight:800;padding:10px 16px;border-radius:999px;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+section{padding:58px 5vw;max-width:1100px;margin:auto}h2{font-size:clamp(31px,6vw,47px);color:#0b3b34;text-align:center}h2 em{color:#0d9488;font-style:normal}
+.sub{text-align:center;color:#4b7a70;margin:9px auto 28px;max-width:620px;line-height:1.65}
+.reveal{opacity:0;transform:translateY(26px);transition:.65s}.reveal.on{opacity:1;transform:none}
+.smileBox{background:#fff;border-radius:26px;box-shadow:0 18px 42px #0f766e1c;padding:30px;text-align:center}
+.teeth{display:flex;justify-content:center;gap:6px;margin:8px 0 4px;flex-wrap:wrap}
+.tooth{width:clamp(34px,9vw,58px);height:clamp(52px,13vw,84px);border-radius:14px 14px 22px 22px;border:3px solid #cbd5e1;transition:background .25s;position:relative}
+.tooth:after{content:"";position:absolute;left:18%;right:18%;bottom:-3px;height:16px;background:inherit;border-radius:0 0 12px 12px}
+.smileBox input[type=range]{width:min(520px,92%);accent-color:#0d9488;height:42px;cursor:pointer}
+.smileLbl{display:flex;justify-content:space-between;max-width:520px;margin:0 auto;color:#4b7a70;font-weight:800;font-size:14px}
+#smileScore{font-size:26px;font-weight:800;color:#0d9488;margin-top:10px}
+.row{display:flex;justify-content:space-between;gap:14px;align-items:center;width:100%;text-align:left;background:#fff;color:#0f3d33;border:2.5px solid #ccfbf1;border-radius:18px;padding:19px 21px;margin:11px 0;cursor:pointer;font-family:inherit;font-size:18px;min-height:64px;transition:.28s}
+.row:hover,.row.sel{border-color:#14b8a6;transform:translateX(7px);box-shadow:0 12px 26px #0f766e1a}
+.row b{color:#0d9488;white-space:nowrap}.row small{display:block;color:#6b968d;font-size:13.5px;margin-top:3px;line-height:1.5}
+.row .emo{font-size:32px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}@media(max-width:780px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:20px;padding:26px;box-shadow:0 12px 28px #0f766e14}
+label{display:block;font-weight:800;font-size:14px;color:#115e59;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:14px;border:2px solid #99f6e4;border-radius:12px;font-size:16px;min-height:52px;background:#fbfffe}
+.slip{background:#fff;border:2.5px dashed #14b8a6;border-radius:16px;padding:25px;font-family:'Courier New',monospace;transform:rotate(.9deg);box-shadow:0 18px 40px #0f766e1f}
+.slip h3{text-align:center;color:#115e59}.slip hr{border:0;border-top:2px dashed #5eead4;margin:11px 0}
+.tot{font-size:21px;font-weight:800;display:flex;justify-content:space-between;color:#115e59}
+.btn{display:block;width:100%;background:#25d366;color:#062b14;font-weight:800;font-size:18px;padding:17px;border:0;border-radius:14px;cursor:pointer;margin-top:16px;min-height:57px}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.tip{background:#ecfdf5;border:2px solid #99f6e4;border-radius:18px;padding:22px;text-align:center;transition:.3s}
+.tip:hover{transform:translateY(-7px) rotate(-1deg)}.tip b{font-size:38px;display:block;margin-bottom:9px}.tip p{color:#3f6b62;line-height:1.6;font-size:14.5px}
+footer{background:#0b3b34;color:#99f6e4;text-align:center;padding:32px 5vw;line-height:1.85}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div class="sample">SAMPLE WEBSITE — Treatment qeematein sample hain, muayenay ke baad asal qeemat</div>
+<nav><div class="logo">Muskaan<b>Dental</b> 🦷</div><a class="navbtn" href="#booking">Appointment</a></nav>
+<header class="hero">
+<span class="bubble" style="left:9%;bottom:14%;width:34px;height:34px"></span><span class="bubble" style="right:12%;bottom:20%;width:24px;height:24px;animation-delay:1.4s"></span><span class="bubble" style="left:20%;bottom:8%;width:18px;height:18px;animation-delay:2.4s"></span><span class="bubble" style="right:24%;bottom:10%;width:42px;height:42px;animation-delay:.7s"></span>
+<h1>Muskaan <em>safed</em>,<br>confidence <em>pakka</em></h1>
+<p>Sample dental clinic — safai, filling, braces aur whitening. Neeche smile slider ghuma kar farq dekhein.</p>
+<div class="smileArc"><svg viewBox="0 0 430 150" aria-hidden="true"><path d="M25,25 Q215,185 405,25" fill="none" stroke="#0d9488" stroke-width="15" stroke-linecap="round"/><circle cx="90" cy="8" r="11" fill="#14b8a6"/><circle cx="340" cy="8" r="11" fill="#14b8a6"/></svg></div>
+<div class="chips"><span class="chip">✨ Teeth Whitening</span><span class="chip" style="animation-delay:.7s">🦷 Braces</span><span class="chip" style="animation-delay:1.3s">👶 Bachon ke Daant</span></div></header>
+<section class="reveal"><h2>Smile <em>Slider</em> 😁</h2><p class="sub">Slider aagay barhayein — daant safed hotay jayenge. Ye sample visual hai, asal result muayenay par.</p>
+<div class="smileBox"><div class="teeth" id="teeth"></div>
+<input type="range" id="smileRange" min="0" max="100" value="15" aria-label="Smile safai slider">
+<div class="smileLbl"><span>😬 Pehle</span><span>😁 Baad mein</span></div>
+<div id="smileScore"></div></div></section>
+<section class="reveal"><h2>Treatments &amp; <em>Qeematein</em></h2><p class="sub">Treatment tap karein — appointment slip bhar jayegi. (Sample qeematein)</p><div id="treats"></div></section>
+<section class="reveal"><h2>Daanton ki <em>Dekh-bhaal</em></h2><p class="sub">Rozana ki choti aadatein, bari muskaan.</p>
+<div class="tips"><div class="tip"><b>🪥</b><p>Din mein 2 dafa, 2 minute brush karein.</p></div>
+<div class="tip"><b>🧵</b><p>Floss se daanton ke darmiyan safai karein.</p></div>
+<div class="tip"><b>🥤</b><p>Meethi cold drink kam, pani zyada piyen.</p></div>
+<div class="tip"><b>📅</b><p>Har 6 mah mein dental checkup karwayein.</p></div></div></section>
+<section id="booking" class="reveal"><h2>Appointment <em>Slip</em></h2><p class="sub">Payment: Cash / JazzCash / Easypaisa (clinic par confirm karein).</p>
+<div class="grid"><form class="card" id="form">
+<label>Aapka naam</label><input id="fName" required placeholder="Maslan: Zara Ahmed">
+<label>Mobile</label><input id="fPhone" inputmode="tel" required placeholder="03xx xxxxxxx">
+<label>Treatment</label><select id="fTreat"></select>
+<label>Din</label><input type="date" id="fDate"><label>Waqt</label><select id="fTime"><option>11:00 AM</option><option>1:00 PM</option><option>4:00 PM</option><option>6:00 PM</option><option>8:00 PM</option></select>
+<label>Note</label><textarea id="fNote" rows="2" placeholder="Daant mein dard hai / safai karwani hai…"></textarea>
+<button class="btn" type="submit">WhatsApp Par Appointment Lein</button></form>
+<div class="slip"><h3>🦷 MUSKAAN DENTAL 🦷</h3><hr><div id="slipBody"></div><hr><div class="tot"><span>Total</span><span id="slipTotal">Rs 0</span></div><p style="text-align:center;margin-top:8px">Sample slip</p></div>
+</div></section>
+<footer>Muskaan Dental Clinic (Sample) • Rozana 11 AM – 9 PM (sample timing)<br>Appointment WhatsApp: 0305 8545286</footer>
+<script>
+/* ===== CLIENT SETTINGS / CONFIG — naam, number, treatments/qeematein sirf yahan badlein ===== */
+const CONFIG={businessName:"Muskaan Dental Clinic",whatsapp:"923058545286",
+services:[{name:"Scaling & Polishing",emo:"✨",desc:"Daanton ki mukammal safai",price:4000},{name:"Teeth Whitening",emo:"😁",desc:"Ek sitting mein chamak (sample)",price:18000},{name:"Filling (Tooth Colour)",emo:"🦷",desc:"Keera laga daant bharna",price:3500},{name:"Root Canal",emo:"🩺",desc:"Dard wala daant bachana",price:12000},{name:"Braces (Metal)",emo:"😬",desc:"Poora treatment, qiston par (sample)",price:90000},{name:"Bachon ka Checkup",emo:"👶",desc:"Naram andaaz, fluoride (sample)",price:2000}]};
+/* ===== CONFIG khatam ===== */
+const $=id=>document.getElementById(id),rs=n=>"Rs "+n.toLocaleString("en-PK");
+let sel=0;
+$("teeth").innerHTML=Array.from({length:8},()=>'<div class="tooth"></div>').join("");
+function smile(){const v=+$("smileRange").value;const l=62+v*0.36;
+document.querySelectorAll(".tooth").forEach((t,i)=>{t.style.background=`hsl(46,${Math.max(4,52-v*0.5)}%,${l+((i%3)-1)*2}%)`});
+$("smileScore").textContent=v<35?"😬 Safai ki zaroorat hai":v<70?"🙂 Behtari aa rahi hai":"😁 Shandaar muskaan! (sample visual)";}
+$("smileRange").addEventListener("input",smile);smile();
+$("treats").innerHTML=CONFIG.services.map((s,i)=>`<button type="button" class="row ${i===0?'sel':''}" data-i="${i}"><span class="emo">${s.emo}</span><span style="flex:1">${s.name}<small>${s.desc}</small></span><b>${rs(s.price)}</b></button>`).join("");
+$("fTreat").innerHTML=CONFIG.services.map((s,i)=>`<option value="${i}">${s.name} — ${rs(s.price)}</option>`).join("");
+function slip(){const s=CONFIG.services[sel];$("slipBody").innerHTML=`Naam: ${$("fName").value||"—"}<br>Mobile: ${$("fPhone").value||"—"}<br>Treatment: ${s.name}<br>Din: ${$("fDate").value||"—"} Waqt: ${$("fTime").value}`;$("slipTotal").textContent=rs(s.price);}
+document.querySelectorAll(".row").forEach(r=>r.onclick=()=>{sel=+r.dataset.i;$("fTreat").value=sel;document.querySelectorAll(".row").forEach(x=>x.classList.toggle("sel",x===r));slip();document.getElementById("booking").scrollIntoView({behavior:"smooth"})});
+$("fTreat").onchange=e=>{sel=+e.target.value;document.querySelectorAll(".row").forEach((x,i)=>x.classList.toggle("sel",i===sel));slip()};
+["fName","fPhone","fDate","fTime"].forEach(id=>$(id).addEventListener("input",slip));slip();
+$("form").onsubmit=e=>{e.preventDefault();const s=CONFIG.services[sel];const msg=`Assalam-o-Alaikum! ${CONFIG.businessName} appointment:%0A• Naam: ${encodeURIComponent($("fName").value)}%0A• Mobile: ${encodeURIComponent($("fPhone").value)}%0A• Treatment: ${encodeURIComponent(s.name)} (${rs(s.price)} sample)%0A• Din: ${$("fDate").value||"-"} Waqt: ${$("fTime").value}%0A• Note: ${encodeURIComponent($("fNote").value||"-")}`;
+window.open(`https://wa.me/${CONFIG.whatsapp}?text=${msg}`,"_blank")};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("on")),{threshold:.1});document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
